@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container-fluid px-4">
+
+            <div class="d-flex justify-content-between align-items-center">
+
+                <div class="d-flex align-items-center gap-3">
+
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+
+                    <div class="logo-text">
+                        <h2>What's For Dinner</h2>
+                        <p>Your daily meal inspiration</p>
+                    </div>
+
+                </div>
+
+                <div class="header-actions d-flex align-items-center gap-4">
+
+                    <a href="#" class="header-icon">
+                        <i class="fa-solid fa-bookmark"></i>
+                    </a>
+
+                    <a href="#" class="header-icon">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                    </a>
+
+                    <a href="#" class="header-icon">
+                        <i class="fa-solid fa-gear"></i>
+                    </a>
+
+                    <div class="profile-image">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main class="recipe-section py-5" id="recipe">
+
+        <div class="container-fluid px-4">
+
+            <div class="recipe-card">
+
+                <div class="row g-0">
+
+                    <!-- Recipe Image -->
+
+                    <div class="col-lg-5">
+
+                        <div class="recipe-image">
+
+                            <img id="recipeImage"
+                                src="./images/recipe1.avif"
+                                alt="Classic Beef Burger">
+
+                            <div class="rating-badge">
+                                <i class="fa-solid fa-star"></i>
+                                <span id="recipeRating">4.8</span>
+                                <small id="recipeReviews">(512 reviews)</small>
+                            </div>
+
+                            <div class="recipe-stats">
+
+                                <div class="stat-item">
+                                    <i class="fa-regular fa-clock"></i>
+                                    <span>Prep Time</span>
+                                    <strong id="prepTime">15 min</strong>
+                                </div>
+
+                                <div class="stat-item">
+                                    <i class="fa-solid fa-fire-burner"></i>
+                                    <span>Cook Time</span>
+                                    <strong id="cookTime">20 min</strong>
+                                </div>
+
+                                <div class="stat-item">
+                                    <i class="fa-solid fa-users"></i>
+                                    <span>Servings</span>
+                                    <strong id="servings">4 people</strong>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Recipe Details -->
+
+                    <div class="col-lg-7">
+
+                        <div class="recipe-content">
+
+                            <div class="d-flex justify-content-between align-items-start">
+
+                                <div>
+
+                                    <div class="recipe-badges">
+                                        <span class="badge" id="recipeDifficulty">Easy</span>
+                                        <span class="badge" id="recipeCategory">Dinner</span>
+                                    </div>
+
+                                    <h1 id="recipeName">Classic Beef Burger</h1>
+
+                                    <p class="recipe-description" id="recipeDescription">
+                                        Juicy homemade burger with all the fixings
+                                    </p>
+
+                                </div>
+
+                                <div class="recipe-actions">
+                                    <button>
+                                        <i class="fa-solid fa-bookmark"></i>
+                                    </button>
+
+                                    <button>
+                                        <i class="fa-solid fa-share-nodes"></i>
+                                    </button>
+                                </div>
+
+                            </div>
+
+                            <!-- Preparation Warning -->
+
+                            <div class="alert alert-danger d-none mt-4" id="prepWarning">
+
+                                <div class="d-flex align-items-center gap-3">
+
+                                    <i class="fa-solid fa-triangle-exclamation fs-4"></i>
+
+                                    <div>
+                                        <h5 class="mb-1">Extended Preparation Time</h5>
+
+                                        <p class="mb-0">
+                                            This recipe requires more than 45 minutes to prepare.
+                                            Plan accordingly!
+                                        </p>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Recipe Tabs -->
+
+                            <ul class="nav nav-tabs recipe-tabs" id="recipeTabs" role="tablist">
+
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link active"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#ingredients"
+                                        type="button"
+                                        role="tab">
+
+                                        <i class="fa-solid fa-list-check"></i>
+                                        Ingredients
+
+                                    </button>
+                                </li>
+
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#instructions"
+                                        type="button"
+                                        role="tab">
+
+                                        <i class="fa-solid fa-book-open"></i>
+                                        Instructions
+
+                                    </button>
+                                </li>
+
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#nutrition"
+                                        type="button"
+                                        role="tab">
+
+                                        <i class="fa-solid fa-chart-pie"></i>
+                                        Nutrition
+
+                                    </button>
+                                </li>
+
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link"
+                                        data-bs-toggle="tab"
+                                        data-bs-target="#tips"
+                                        type="button"
+                                        role="tab">
+
+                                        <i class="fa-solid fa-lightbulb"></i>
+                                        Chef's Tips
+
+                                    </button>
+                                </li>
+
+                            </ul>
+
+                            <!-- Tab Content -->
+
+                            <div class="tab-content mt-3">
+
+                                <div class="tab-pane fade show active"
+                                    id="ingredients"
+                                    role="tabpanel">
+
+                                    <div class="ingredients-list" id="ingredientsList">
+                                    </div>
+
+                                </div>
+
+                                <div class="tab-pane fade"
+                                    id="instructions"
+                                    role="tabpanel">
+
+                                    <div class="ingredients-list" id="instructionsList">
+                                        <h5>Cooking Instructions</h5>
+                                    </div>
+
+                                </div>
+
+                                <div class="tab-pane fade"
+                                    id="nutrition"
+                                    role="tabpanel">
+
+                                    <div class="ingredients-list" id="nutritionList">
+                                        <h5>Nutrition Facts</h5>
+                                    </div>
+
+                                </div>
+
+                                <div class="tab-pane fade"
+                                    id="tips"
+                                    role="tabpanel">
+
+                                    <div class="ingredients-list" id="tipsList">
+                                        <h5>Chef's Tips</h5>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Random Recipe Button -->
+
+                            <button class="random-btn" id="randomBtn"  onclick="displayRecipe(getRandomRecipe())">
+                                <i class="fa-solid fa-rotate"></i>
+                                Try Another Recipe
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+
+</body>
+
+</html>
